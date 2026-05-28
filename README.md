@@ -5,3 +5,7 @@ The AgentMail Toolkit integrates popular agent frameworks and protocols includin
 ## Setup & Usage
 
 See the [Python](/python) and [Node](/node) packages for language specific setup and usage.
+
+## Contributing
+
+We welcome contributions! Please feel free to submit a Pull Request or open an issue for bug reports and feature suggestions.
