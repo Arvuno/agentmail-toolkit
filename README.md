@@ -8,3 +8,6 @@ See the [Python](/python) and [Node](/node) packages for language specific setup
 
 ## Contributing
 PRs welcome!
+
+<!-- Contributor: Arvuno - documentation update -->
+
